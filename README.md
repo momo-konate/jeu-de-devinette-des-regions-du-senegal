@@ -21,7 +21,7 @@ python main.py
 
 1. Tapez le nom d’une région dans la boîte de dialogue.
 2. Si la réponse est correcte, le nom apparaît sur la carte.
-3. Tapez `Exit` (ou cliquez sur Annuler) pour quitter. Les régions non trouvées sont enregistrées dans `states_to_learn.csv`.
+3. Tapez `Exit` (ou cliquez sur Annuler) pour quitter. Les régions non trouvées sont enregistrées dans `regions_a_apprendre.csv`.
 
 ## Fichiers
 
