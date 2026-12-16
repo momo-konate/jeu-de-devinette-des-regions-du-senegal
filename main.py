@@ -42,5 +42,5 @@ if len(guessed_states) == len(all_states):
     writer.goto(0, 290)
     writer.write("Bravo ! Les 14 regions sont trouvés.", align="center", font=("Arial", 18, "bold"))
 
-# La fenêtre reste ouverte jusqu'à un clic
+
 screen.mainloop()
